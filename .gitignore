@@ -1,0 +1,7 @@
+Assemblies/*
+!Assemblies/MedicalSolutions.dll
+dist/
+obj/
+bin/
+*.user
+__pycache__/
