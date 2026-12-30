@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>SloppyMods Medical Solutions</name>
+  <author>SloppyMod</author>
+  <packageId>sloppymod.medicalsolutions</packageId>
+  <modVersion>0.9.2</modVersion>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>Build 0.9.2
+
+Advanced medical machines for your hospital: an MRI, a CT scanner, a biobed, life support, radiotherapy and more.
+
+In development: this build has the plan and the artwork, and adds nothing to the game yet.</description>
+</ModMetaData>
