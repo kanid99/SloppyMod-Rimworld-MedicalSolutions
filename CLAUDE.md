@@ -14,6 +14,12 @@ Same rules as the other SloppyMods repositories:
 - Once there is C#, commit the compiled `Assemblies/MedicalSolutions.dll` in the same commit as any code change.
 - Keep `packageId` (`sloppymod.medicalsolutions`) unchanged. Def names are prefixed `MedSol_`; the namespace is `MedicalSolutions`.
 
+## Notes and progress (the owner's standing instruction)
+
+- `claude/` holds the ideas with their status, where the project is, what's next and a log. Read `claude/README.md` first in a new session.
+- Keep it up to date without being asked: write down the owner's ideas and answers in the same turn, and update STATUS.md and LOG.md before finishing. Push,
+  because the workspace can disappear. The repository is public: nothing personal goes in.
+
 ## This mod
 
 - Read `docs/DESIGN.md` first, and keep it true: it says what the owner decided and what was only proposed.
